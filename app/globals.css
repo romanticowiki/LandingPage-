@@ -1620,6 +1620,11 @@ img {
   padding-inline: 4px;
 }
 
+.final-callout__actions > .final-callout__primary {
+  color: var(--white);
+  padding-inline: 24px;
+}
+
 .site-footer {
   background: var(--ink);
   color: var(--white);
@@ -1686,9 +1691,13 @@ img {
     color: var(--teal-deep);
   }
 
-  .final-callout__actions > a:hover,
+  .final-callout__actions > .final-callout__secondary:hover,
   .context-photo figcaption a:hover {
     color: var(--ink);
+  }
+
+  .final-callout__actions > .final-callout__primary:hover {
+    color: var(--white);
   }
 }
 

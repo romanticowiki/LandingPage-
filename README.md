@@ -1,6 +1,6 @@
 # Aula Remota — landing oficial
 
-Sitio público de Aula Remota, un producto de RFD Innovations que explica cómo se ofrecerán escritorios académicos desde el navegador. La landing es informativa: no autentica personas, no recibe credenciales y no se conecta con AWS ni con el laboratorio.
+Sitio público de Aula Remota, un producto de RFD Innovations que explica cómo se ofrecen escritorios académicos desde el navegador. La landing es informativa: no autentica personas ni recibe credenciales; enlaza al portal del laboratorio, que funciona como una aplicación independiente.
 
 ## Tecnologías y requisitos
 
@@ -56,7 +56,7 @@ La carpeta `src/` es opcional en Next.js. Se conserva la estructura raíz porque
 - Colores oficiales: `#00B4D8` y `#FF6B6B`.
 - Manrope para lectura e IBM Plex Mono para etiquetas técnicas.
 - El logotipo original de RFD Innovations se conserva sin sustitución.
-- Las maquetas se identifican como conceptuales y el acceso al laboratorio permanece deshabilitado.
+- Las maquetas se identifican como conceptuales y el acceso real se ofrece mediante un enlace claro al portal independiente.
 - `prefers-reduced-motion` elimina el movimiento no esencial.
 
 Las atribuciones de recursos están en [ASSET-LICENSES.md](./ASSET-LICENSES.md). Las decisiones y riesgos de seguridad están en [SECURITY.md](./SECURITY.md), y la evidencia de auditoría en [AUDIT-REPORT.md](./AUDIT-REPORT.md).
@@ -72,6 +72,6 @@ No se requiere `vercel.json`, exportación estática forzada ni variables de ent
 
 ## Límites actuales
 
-- `lab.aulasremotas.net` todavía no se presenta como acceso público disponible.
+- `lab.aulasremotas.net` requiere una cuenta autorizada del curso; no es un acceso público abierto.
 - Las maquetas no consumen datos productivos.
 - Los requisitos finales de red y navegador se confirmarán con las pruebas del laboratorio.

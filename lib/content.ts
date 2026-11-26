@@ -59,7 +59,7 @@ export const faqs = [
   {
     question: "¿Ya puedo utilizar el laboratorio?",
     answer:
-      "No. El acceso público todavía no está disponible. Cuando se habilite, el laboratorio estará en lab.aulasremotas.net.",
+      "Sí. El portal está disponible para alumnos y maestros con credenciales del curso. No es un acceso abierto: cada persona debe iniciar sesión con una cuenta autorizada.",
   },
   {
     question: "¿Necesito instalar un programa?",

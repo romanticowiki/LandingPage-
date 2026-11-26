@@ -70,5 +70,5 @@ test("layout remains readable at simulated 200 percent zoom", async ({ page }) =
 
   expect(dimensions.scrollWidth).toBeLessThanOrEqual(dimensions.clientWidth + 1);
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
-  await expect(page.getByText("El acceso público aún no está disponible.")).toBeVisible();
+  await expect(page.getByText("El portal está disponible para cuentas autorizadas del curso.")).toBeVisible();
 });

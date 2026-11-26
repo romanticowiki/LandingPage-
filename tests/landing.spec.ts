@@ -14,7 +14,11 @@ test.describe("Aula Remota", () => {
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(
       "Escritorios académicos desde el navegador.",
     );
-    await expect(page.getByText("El acceso público aún no está disponible.")).toBeVisible();
+    await expect(page.getByText("El portal está disponible para cuentas autorizadas del curso.")).toBeVisible();
+    await expect(page.getByRole("link", { name: "Entrar al laboratorio" })).toHaveAttribute(
+      "href",
+      "https://lab.aulasremotas.net/guacamole/",
+    );
     expect(errors).toEqual([]);
   });
 
@@ -192,7 +196,7 @@ test("the essential content remains understandable without JavaScript", async ({
   await page.goto("http://127.0.0.1:3210/");
 
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
-  await expect(page.getByText("El acceso público aún no está disponible.")).toBeVisible();
+  await expect(page.getByText("El portal está disponible para cuentas autorizadas del curso.")).toBeVisible();
   await expect(page.getByRole("heading", { name: "Preguntas sobre el acceso y el proyecto." })).toBeVisible();
   await context.close();
 });

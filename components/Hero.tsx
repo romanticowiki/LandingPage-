@@ -116,7 +116,7 @@ export function Hero() {
               </a>
             </div>
             <p className="availability-note">
-              El acceso público aún no está disponible. Esta página explica el proyecto y no solicita credenciales.
+              El portal está disponible para cuentas autorizadas del curso. Esta landing no solicita credenciales.
             </p>
           </motion.div>
         </div>

@@ -4,13 +4,23 @@ export function FinalCallout() {
   return (
     <section className="final-callout" aria-labelledby="final-title">
       <div className="site-shell final-callout__inner">
-        <span className="final-callout__status"><i />Estado actual</span>
-        <h2 id="final-title">El laboratorio todavía no está abierto al público.</h2>
+        <span className="final-callout__status"><i />Acceso disponible</span>
+        <h2 id="final-title">El laboratorio ya está disponible para el curso.</h2>
         <p>
-          Antes de habilitarlo, el equipo validará la infraestructura, la seguridad y el funcionamiento de las sesiones.
+          Alumnos y maestros con una cuenta autorizada pueden iniciar sesión en el portal. Las credenciales se solicitan dentro del laboratorio, no en esta landing.
         </p>
         <div className="final-callout__actions">
-          <a href="#como-funciona">Entender cómo funciona <PixelIcon name="arrow" size={18} /></a>
+          <a
+            className="button button--primary final-callout__primary"
+            href="https://lab.aulasremotas.net/guacamole/"
+          >
+            Entrar al laboratorio
+            <PixelIcon name="arrow" size={18} />
+          </a>
+          <a className="final-callout__secondary" href="#como-funciona">
+            Entender cómo funciona
+            <PixelIcon name="arrow" size={18} />
+          </a>
         </div>
       </div>
     </section>
