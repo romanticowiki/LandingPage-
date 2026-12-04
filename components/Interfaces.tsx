@@ -188,9 +188,9 @@ export function Interfaces() {
               {active === panelIndex && (
                 <motion.div
                   animate={{ opacity: 1, x: 0 }}
-                  initial={{ opacity: 0, x: reduceMotion ? 0 : 18 }}
+                  initial={{ opacity: 0, x: reduceMotion ? 0 : 12 }}
                   key={active}
-                  transition={{ duration: reduceMotion ? 0 : 0.34, ease: [0.22, 1, 0.36, 1] }}
+                  transition={{ duration: reduceMotion ? 0 : 0.3, ease: [0.22, 1, 0.36, 1] }}
                 >
                   {panelIndex === 0 ? <StudentMockup /> : <SupervisorMockup />}
                 </motion.div>

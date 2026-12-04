@@ -26,7 +26,7 @@ export function SocialCard() {
       </div>
       <div style={{ display: "flex", flexDirection: "column", gap: 28, maxWidth: 940 }}>
         <span style={{ color: "#006b7c", fontSize: 20, letterSpacing: 3, textTransform: "uppercase" }}>
-          Proyecto en desarrollo · RFD Innovations
+          Prototipo funcional · RFD Innovations
         </span>
         <div style={{ fontSize: 72, fontWeight: 700, letterSpacing: -3.5, lineHeight: 1.02 }}>
           Escritorios académicos desde el navegador.

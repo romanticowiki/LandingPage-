@@ -19,9 +19,9 @@ function RemoteSessionVisual() {
       <motion.div
         animate={{ opacity: 1, y: 0 }}
         className="system-flow"
-        initial={{ opacity: reduceMotion ? 1 : 0, y: reduceMotion ? 0 : 18 }}
+        initial={{ opacity: reduceMotion ? 1 : 0, y: reduceMotion ? 0 : 12 }}
         transition={{
-          duration: reduceMotion ? 0 : 0.55,
+          duration: reduceMotion ? 0 : 0.4,
           ease: [0.22, 1, 0.36, 1],
         }}
       >
@@ -83,15 +83,15 @@ export function Hero() {
           <motion.div
             animate={{ opacity: 1, y: 0 }}
             className="hero__copy"
-            initial={{ opacity: reduceMotion ? 1 : 0, y: reduceMotion ? 0 : 18 }}
+            initial={{ opacity: reduceMotion ? 1 : 0, y: reduceMotion ? 0 : 12 }}
             transition={{
-              duration: reduceMotion ? 0 : 0.55,
+              duration: reduceMotion ? 0 : 0.4,
               ease: [0.22, 1, 0.36, 1],
             }}
           >
             <div className="hero__eyebrow">
               <span className="status-dot" />
-              Aula Remota · Proyecto en desarrollo
+              Aula Remota · Prototipo funcional
             </div>
             <h1 id="hero-title">Escritorios académicos desde el navegador.</h1>
           </motion.div>
@@ -99,10 +99,10 @@ export function Hero() {
           <motion.div
             animate={{ opacity: 1, y: 0 }}
             className="hero__summary"
-            initial={{ opacity: reduceMotion ? 1 : 0, y: reduceMotion ? 0 : 18 }}
+            initial={{ opacity: reduceMotion ? 1 : 0, y: reduceMotion ? 0 : 12 }}
             transition={{
               delay: reduceMotion ? 0 : 0.08,
-              duration: reduceMotion ? 0 : 0.55,
+              duration: reduceMotion ? 0 : 0.4,
               ease: [0.22, 1, 0.36, 1],
             }}
           >
@@ -122,12 +122,12 @@ export function Hero() {
         </div>
 
         <motion.div
-          animate={{ opacity: 1, scale: 1 }}
+          animate={{ opacity: 1 }}
           className="hero__visual"
-          initial={{ opacity: reduceMotion ? 1 : 0, scale: reduceMotion ? 1 : 0.985 }}
+          initial={{ opacity: reduceMotion ? 1 : 0 }}
           transition={{
             delay: reduceMotion ? 0 : 0.12,
-            duration: reduceMotion ? 0 : 0.7,
+            duration: reduceMotion ? 0 : 0.4,
             ease: [0.22, 1, 0.36, 1],
           }}
         >

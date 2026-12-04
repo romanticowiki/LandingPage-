@@ -15,10 +15,12 @@ test.describe("Aula Remota", () => {
       "Escritorios académicos desde el navegador.",
     );
     await expect(page.getByText("El portal está disponible para cuentas autorizadas del curso.")).toBeVisible();
-    await expect(page.getByRole("link", { name: "Entrar al laboratorio" })).toHaveAttribute(
-      "href",
-      "https://lab.aulasremotas.net/guacamole/",
-    );
+    // Hay varios enlaces con este nombre (cabecera, menú móvil, cierre): todos deben apuntar al laboratorio.
+    const entradas = await page.getByRole("link", { name: "Entrar al laboratorio", includeHidden: true }).all();
+    expect(entradas.length).toBeGreaterThan(1);
+    for (const entrada of entradas) {
+      await expect(entrada).toHaveAttribute("href", "https://lab.aulasremotas.net/guacamole/");
+    }
     expect(errors).toEqual([]);
   });
 

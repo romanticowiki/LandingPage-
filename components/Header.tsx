@@ -49,10 +49,9 @@ export function Header() {
         </nav>
 
         <div className="site-header__actions">
-          <span className="header-status">
-            <span className="status-dot" aria-hidden="true" />
-            En desarrollo
-          </span>
+          <a className="header-cta" href="https://lab.aulasremotas.net/guacamole/">
+            Entrar al laboratorio
+          </a>
           <button
             aria-controls={open ? "menu-movil" : undefined}
             aria-expanded={open}
@@ -97,6 +96,10 @@ export function Header() {
                   <PixelIcon name="arrow" size={20} />
                 </a>
               ))}
+              <a href="https://lab.aulasremotas.net/guacamole/">
+                <span>Entrar al laboratorio</span>
+                <PixelIcon name="arrow" size={20} />
+              </a>
             </motion.nav>
           </motion.div>
         )}

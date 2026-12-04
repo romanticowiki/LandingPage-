@@ -18,7 +18,7 @@ const sharedProps = {
   stroke: "currentColor",
   strokeLinecap: "square" as const,
   strokeLinejoin: "miter" as const,
-  strokeWidth: 1.75,
+  strokeWidth: 1.5,
   vectorEffect: "non-scaling-stroke" as const,
 };
 
